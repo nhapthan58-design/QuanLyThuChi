@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer wallet body inside safe zone (28..80) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,36h36c3.3,0 6,2.7 6,6v24c0,3.3 -2.7,6 -6,6H34c-3.3,0 -6,-2.7 -6,-6V42C28,38.7 30.7,36 34,36z"/>
+    <!-- Wallet flap / top accent cutout -->
+    <path
+        android:fillColor="#0068FF"
+        android:pathData="M34,42h36v3H34z"/>
+    <!-- Wallet clasp pocket on right -->
+    <path
+        android:fillColor="#0068FF"
+        android:pathData="M62,50h14v12H62c-3.3,0 -6,-2.7 -6,-6v0C56,52.7 58.7,50 62,50z"/>
+    <!-- Coin / button dot inside clasp -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62,56m-2.8,0a2.8,2.8 0 1,0 5.6,0a2.8,2.8 0 1,0 -5.6,0"/>
+</vector>
